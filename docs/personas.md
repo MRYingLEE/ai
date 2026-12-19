@@ -72,3 +72,7 @@ To work on a persona with an unreleased version of `@jupyter-ai/agent-lite`:
 1. In this repository, build and install the packages in development mode: `jlpm install && jlpm build`, then `python scripts/dev_install.py`.
 2. In the persona repository, use the same Python environment and link the `@jupyter-ai/agent-lite` workspace: `jlpm link /path/to/this-repository/packages/agent-lite`. This writes a `portal:` resolution in `package.json` that must not be committed.
 3. Build the persona and install it with `jupyter-builder develop . --overwrite`, then reload JupyterLab.
+
+## The `xeus-x-integration` branch
+
+The `xeus-x-integration` branch exists for Xeus-X deployments and for the [`ai-agent-playground`](https://github.com/MRYingLEE/ai-agent-playground) playground, which builds the `jupyter-ai-agent-lite` and `jupyternaut-lite` wheels from a pinned commit of this branch. It is `main` plus this documentation commit and has no functional changes yet. The Jupyter AI command bridge that Xeus-X uses lives on the Xeus-X side, so the branch does not change the packages.
